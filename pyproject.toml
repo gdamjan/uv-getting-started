@@ -8,7 +8,7 @@ authors = [
 ]
 license-files = ["LICENSE"]
 classifiers = ["Private :: Do Not Upload"]
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = [
     "httpx>=0.28.0",
     "polars>=2.0.0",
@@ -30,5 +30,5 @@ dev = [
     "ruff>=0.17.2",
     "pytest>=8.4.0",
     "granian[reload]>=2",
-    "ty>=0.0.91",
+    "ty>=1,<2",
 ]
